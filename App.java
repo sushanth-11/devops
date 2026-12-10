@@ -4,7 +4,7 @@ public class App {
     }
 
     public static void main(String[] args) {
-        System.out.println("10 * 7 = " + prod(10, 7));
+        System.out.println("10 * 6 = " + prod(10, 6));
         System.out.println("testing");
     }
 }
